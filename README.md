@@ -5,7 +5,7 @@ Une fois installé, Pont se met à jour lui-même (Réglages › Mises à jour) 
 
 ## Téléphone et tablette (Android)
 
-- **Pont (test)** 0.4.0-test.98 (6 novembre 2026) : [pont-beta-98.apk](https://github.com/Toytle56/Pont-versions/releases/download/beta-98/pont-beta-98.apk)
+- **Pont (test)** 0.4.0-test.99 (7 décembre 2026) : [pont-beta-99.apk](https://github.com/Toytle56/Pont-versions/releases/download/beta-99/pont-beta-99.apk)
 
 Sur le téléphone : ouvrir le lien, télécharger, puis autoriser l'installation d'applications pour le navigateur.
 
